@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heavenly Revelation HR Aftercare</title>
+    <!-- Font Awesome 5 (free) for icons -->
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, system-ui, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(145deg, #f9f3e7 0%, #fff5e9 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 1.5rem;
+        }
+
+        /* main card */
+        .aftercare-card {
+            max-width: 1000px;
+            width: 100%;
+            background: white;
+            border-radius: 3rem 3rem 2rem 2rem;
+            box-shadow: 0 25px 45px -12px rgba(110, 70, 30, 0.25),
+                        0 2px 10px 0 rgba(0,0,0,0.05);
+            overflow: hidden;
+            border: 1px solid rgba(252, 215, 175, 0.5);
+        }
+
+        /* decorative header band */
+        .header-band {
+            background: #a56b3c;
+            height: 12px;
+            width: 100%;
+        }
+
+        /* main heading area */
+        .title-section {
+            background: #fbe9d2;
+            padding: 2.2rem 2rem 1.8rem 2rem;
+            text-align: center;
+            border-bottom: 3px dashed #d4a373;
+        }
+
+        .main-heading {
+            font-size: 2.8rem;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            color: #3b2a1a;
+            text-transform: uppercase;
+            word-break: break-word;
+            line-height: 1.2;
+            text-shadow: 2px 2px 0 #fef6e8, 4px 4px 0 rgba(165, 107, 60, 0.15);
+        }
+
+        .main-heading i {
+            color: #b97c4b;
+            font-size: 2.4rem;
+            margin: 0 0.4rem;
+        }
+
+        /* under message (strapline) */
+        .under-message {
+            font-size: 1.6rem;
+            font-weight: 500;
+            color: #5e3f28;
+            background: #fff1df;
+            display: inline-block;
+            padding: 0.5rem 2rem;
+            margin-top: 1rem;
+            border-radius: 60px;
+            box-shadow: inset 0 -2px 0 #dbb58b;
+        }
+
+        .under-message i {
+            color: #c27e4a;
+            margin-right: 8px;
+        }
+
+        /* content grid */
+        .content-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0;
+            background: #fffaf3;
+        }
+
+        /* left column */
+        .left-panel {
+            padding: 2rem 1.8rem 2.5rem 2rem;
+            background: #ffffff;
+            border-right: 1px solid #fad6b3;
+        }
+
+        .left-panel h2 {
+            font-size: 1.9rem;
+            font-weight: 700;
+            color: #4a3320;
+            border-left: 10px solid #d89f6e;
+            padding-left: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .care-desc {
+            font-size: 1.3rem;
+            background: #fef3e7;
+            padding: 1.2rem 1.4rem;
+            border-radius: 30px;
+            color: #3f2c19;
+            margin-bottom: 2rem;
+            font-weight: 500;
+            box-shadow: 0 4px 8px #f0d8bf;
+        }
+
+        .care-desc i {
+            color: #a86f40;
+            margin-right: 10px;
+        }
+
+        .activities-block {
+            background: #f5e4d1;
+            border-radius: 35px;
+            padding: 1.6rem 1.8rem;
+            margin-bottom: 2rem;
+        }
+
+        .activities-block h3 {
+            font-size: 1.7rem;
+            color: #2d1f12;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 1.2rem;
+        }
+
+        .activities-block h3 i {
+            font-size: 2rem;
+            color: #b56429;
+        }
+
+        .activities-list {
+            list-style: none;
+        }
+
+        .activities-list li {
+            font-size: 1.25rem;
+            padding: 0.6rem 0 0.6rem 2rem;
+            position: relative;
+            font-weight: 500;
+            color: #2f210f;
+            border-bottom: 1px dashed #c9a77b;
+        }
+
+        .activities-list li:last-child {
+            border-bottom: none;
+        }
+
+        .activities-list li i {
+            color: #a86b38;
+            width: 1.8rem;
+            position: absolute;
+            left: 0;
+            top: 0.7rem;
+            font-size: 1.3rem;
+        }
+
+        .grade-fee {
+            background: #ffe5d0;
+            border-radius: 2rem;
+            padding: 1.5rem 1.8rem;
+            margin-top: 1rem;
+        }
+
+        .grade-fee p {
+            font-size: 1.4rem;
+            font-weight: 600;
+            color: #341f0e;
+        }
+
+        .grade-fee i {
+            color: #b35f1f;
+        }
+
+        .fee-highlight {
+            background: #b77c4a;
+            color: white !important;
+            padding: 0.4rem 1rem;
+            border-radius: 40px;
+            display: inline-block;
+            margin: 0.5rem 0.2rem 0 0;
+            font-weight: 600;
+            font-size: 1.3rem;
+        }
+
+        .fee-highlight span {
+            font-weight: 800;
+            font-size: 1.7rem;
+            margin-left: 5px;
+        }
+
+        /* right column */
+        .right-panel {
+            padding: 2rem 2rem 2.5rem 1.8rem;
+            background: #fef7ef;
+        }
+
+        .right-panel h2 {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #422f1c;
+            border-left: 10px solid #b3804b;
+            padding-left: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .info-bubble {
+            background: white;
+            border-radius: 35px;
+            padding: 2rem 1.8rem;
+            box-shadow: 0 15px 20px -10px #edd7be;
+            border: 1px solid #f3cfae;
+        }
+
+        .req-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            font-size: 1.45rem;
+            padding: 1.2rem 0;
+            border-bottom: 1px solid #edd0b0;
+            color: #362615;
+            font-weight: 500;
+        }
+
+        .req-item:last-child {
+            border-bottom: none;
+        }
+
+        .req-item i {
+            width: 2.5rem;
+            font-size: 2rem;
+            color: #b16422;
+            text-align: center;
+        }
+
+        .req-item strong {
+            color: #000;
+            font-weight: 700;
+            margin-right: 8px;
+            background: #ffe1c2;
+            padding: 0.2rem 0.8rem;
+            border-radius: 30px;
+            font-size: 1.3rem;
+        }
+
+        .contact-block {
+            margin-top: 2rem;
+            background: #d7b086;
+            border-radius: 2.5rem;
+            padding: 1.6rem 1.8rem;
+            color: white;
+            text-align: center;
+            box-shadow: 0 10px 0 #8b5a2e;
+            transition: 0.2s;
+        }
+
+        .contact-block:hover {
+            transform: translateY(2px);
+            box-shadow: 0 8px 0 #8b5a2e;
+        }
+
+        .contact-block h3 {
+            font-size: 1.8rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+            margin-bottom: 0.8rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+        }
+
+        .contact-block h3 i {
+            font-size: 2.2rem;
+            color: #ffddb0;
+        }
+
+        .phone-number {
+            font-size: 2.8rem;
+            font-weight: 800;
+            background: white;
+            color: #6b3e16;
+            padding: 0.4rem 1.2rem;
+            border-radius: 80px;
+            display: inline-block;
+            letter-spacing: 2px;
+            border: 2px solid #ffc58b;
+            margin-top: 0.5rem;
+        }
+
+        .phone-number i {
+            color: #b35f1f;
+            font-size: 2.2rem;
+            margin-right: 8px;
+        }
+
+        .small-print {
+            display: flex;
+            justify-content: space-between;
+            padding: 1.2rem 2rem;
+            background: #fff1e3;
+            font-size: 1.15rem;
+            color: #4a311c;
+            border-top: 2px solid #f3cba1;
+            font-weight: 500;
+        }
+
+        .small-print i {
+            color: #b76e31;
+            margin-right: 6px;
+        }
+
+        .footer-note {
+            text-align: center;
+            margin-top: 1rem;
+            color: #826547;
+            font-weight: 500;
+        }
+
+        /* responsiveness */
+        @media (max-width: 700px) {
+            .content-grid {
+                grid-template-columns: 1fr;
+            }
+            .left-panel {
+                border-right: none;
+                border-bottom: 1px solid #fad6b3;
+            }
+            .main-heading {
+                font-size: 2.2rem;
+            }
+            .under-message {
+                font-size: 1.2rem;
+            }
+            .phone-number {
+                font-size: 2.2rem;
+            }
+        }
+
+        @media (max-width: 420px) {
+            .main-heading {
+                font-size: 1.8rem;
+            }
+            .fee-highlight {
+                display: block;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="aftercare-card">
+        <div class="header-band"></div>
+
+        <!-- main heading area -->
+        <div class="title-section">
+            <div class="main-heading">
+                <i class="fas fa-star"></i> HEAVENLY REVELATION HR AFTERCARE <i class="fas fa-star"></i>
+            </div>
+            <div class="under-message">
+                <i class="fas fa-child"></i> 
+				<p><b><i>Matthew 19:14, "Jesus said,'Let all the little children come to me, and do not hinder them, for the kingdom of heaven belongs to such as these"</i></b></p>
+				
+				<p>We want to take care of your child only for after care — after normal school</p>
+            </div>
+        </div>
+
+        <!-- main two column content -->
+        <div class="content-grid">
+            <!-- LEFT: care, activities, grades -->
+            <div class="left-panel">
+                <h2><i class="fas fa-heart" style="color:#b46224; margin-right: 10px;"></i> Our promise</h2>
+                <div class="care-desc">
+                    <i class="fas fa-apple-alt"></i> We provide meals and drinks for the kids 
+                    <span style="display:block; margin-top:8px; font-size:1.1rem; color:#5e3b1d;"><i class="fas fa-utensils"></i> nutritious & yummy</span>
+                </div>
+
+                <!-- Activities block -->
+                <div class="activities-block">
+                    <h3><i class="fas fa-futbol"></i> Activities during aftercare</h3>
+                    <ul class="activities-list">
+                        <li><i class="fas fa-pencil-alt"></i> <strong>Assistance with homework</strong> – every day</li>
+                        <li><i class="fas fa-users"></i> <strong>Socialising</strong> – games & friendship</li>
+                        <li><i class="fas fa-basketball-ball"></i> <strong>Sports</strong> – outdoor & indoor fun</li>
+                    </ul>
+                </div>
+
+                <!-- Grades & monthly fee row -->
+                <div class="grade-fee">
+                    <p><i class="fas fa-users-class"></i> <strong>Grade R – Grade 7</strong> &nbsp; | &nbsp; 
+                    <i class="fas fa-coins"></i> Monthly fee <strong style="background:#a86b38; color:white; padding:0.3rem 1rem; border-radius: 30px;">R1100</strong></p>
+                    <div style="margin-top: 15px;">
+                        <span class="fee-highlight"><i class="fas fa-file-signature"></i> Registration Fee <span>R400</span></span>
+                        <span style="display: inline-block; background: #e6c5a6; padding: 0.2rem 1rem; border-radius: 30px; font-weight: 500; margin-left: 5px;">one‑time</span>
+                    </div>
+                </div>
+                <!-- extra detail : includes both fees clearly -->
+                <div style="margin-top: 20px; background:#d8bb99; border-radius: 20px; padding: 10px 16px; color: #2f1c0a; font-weight: 500; display: flex; gap: 15px; flex-wrap: wrap;">
+                    <span><i class="fas fa-check-circle" style="color:#356d0e;"></i> Monthly R1100</span>
+                    <span><i class="fas fa-check-circle" style="color:#356d0e;"></i> Registration R400</span>
+                    <span><i class="fas fa-check-circle" style="color:#356d0e;"></i> All grades R–7</span>
+                </div>
+            </div>
+
+            <!-- RIGHT: requirements and contact -->
+            <div class="right-panel">
+                <h2><i class="fas fa-clipboard-list"></i> Quick info</h2>
+                <div class="info-bubble">
+                    <div class="req-item">
+                        <i class="fas fa-smile"></i>
+                        <div><strong>Grade R – 7</strong> All primary aftercare</div>
+                    </div>
+                    <div class="req-item">
+                        <i class="fas fa-money-bill-wave"></i>
+                        <div><strong>Monthly fee</strong> R1100 (includes meals & drinks)</div>
+                    </div>
+                    <div class="req-item">
+                        <i class="fas fa-pen"></i>
+                        <div><strong>Registration fee</strong> R400 (once off)</div>
+                    </div>
+                    <div class="req-item">
+                        <i class="fas fa-clock"></i>
+                        <div>After school care — pick up & fun</div>
+                    </div>
+                </div>
+
+                <!-- CONTACT us section with phone number -->
+                <div class="contact-block">
+                    <h3><i class="fas fa-phone-alt"></i> Contact us</h3>
+                    <div class="phone-number">
+                        <i class="fas fa-mobile-alt"></i> 084 488 0032
+						
+                    </div>
+                    <p style="margin-top: 0.8rem; font-size: 1.3rem; font-weight: 400; opacity: 0.9;">
+                        <i class="fas fa-whatsapp" style="font-size: 1.5rem;"></i> call or whatsapp
+                    </p>
+                </div>
+                <!-- extra small reassurance -->
+                <div style="text-align: center; margin-top: 1rem; font-style: italic; color: #7a5b3c;">
+                    <i class="fas fa-shield-alt"></i> Safe & loving environment
+                </div>
+            </div>
+        </div>
+
+        <!-- bottom bar with repetition of fees + grades (visible) -->
+        <div class="small-print">
+            <span><i class="fas fa-users"></i> Grade R to Grade 7</span>
+            <span><i class="fas fa-utensil-spoon"></i> meals & drinks provided</span>
+            <span><i class="fas fa-hand-holding-heart"></i> homework + sports + social</span>
+        </div>
+        <div class="footer-note">
+            ✦ heavenly revelation hr aftercare – where every child is cherished ✦
+        </div>
+    </div>
+    <!-- hidden extra: all requirements visible above, contact prominent -->
+</body>
+</html>
